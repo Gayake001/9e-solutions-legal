@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — UPI Soundbox</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #5f259f;
+      --accent-soft: #f3e8ff;
+      --border: #e2e8f0;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 20px 16px 40px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 22px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      line-height: 1.25;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin-top: 24px;
+      margin-bottom: 8px;
+      font-size: 1.15rem;
+      color: var(--accent);
+    }
+    p, li {
+      color: #1e293b;
+      font-size: 0.98rem;
+    }
+    ul {
+      padding-left: 20px;
+      margin-top: 6px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .highlight {
+      background: #ecfdf5;
+      border-left: 4px solid #10b981;
+      padding: 12px 14px;
+      border-radius: 8px;
+      margin: 18px 0;
+      font-size: 0.95rem;
+      color: #065f46;
+    }
+    a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    @media (min-width: 600px) {
+      .container {
+        padding: 36px 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">9e Solutions</span>
+    <h1>Privacy Policy for UPI Soundbox</h1>
+    <p class="meta">
+      <strong>App Name:</strong> UPI Soundbox (<code>com.solutions9e.upisoundbox</code>)<br />
+      <strong>Developer:</strong> 9e Solutions<br />
+      <strong>Effective Date:</strong> December 2, 2026
+    </p>
+
+    <div class="highlight">
+      <strong>100% On-Device Privacy:</strong> UPI Soundbox processes payment alerts strictly on your phone. We do not operate external servers, collect analytics, or upload your notifications or transaction history anywhere.
+    </div>
+
+    <h2>1. Information We Process &amp; How It Is Used</h2>
+    <p>
+      UPI Soundbox turns your Android device into a voice soundbox for merchants. To provide instant voice payment announcements, the app uses Android's <strong>NotificationListenerService</strong> permission.
+    </p>
+    <ul>
+      <li><strong>Strict On-Device Notification Reading:</strong> <code>NotificationListenerService</code> runs strictly on-device to detect incoming UPI payment notifications from supported payment apps (such as PhonePe, Google Pay, Paytm, and BHIM) and announce the received amount using your device's Text-to-Speech engine.</li>
+      <li><strong>Ignored Notifications:</strong> Notifications from unrelated apps, personal chats, OTPs, or outgoing/debit messages are ignored and never saved.</li>
+      <li><strong>Local Payment Ledger &amp; Settings:</strong> Detected payment amounts, sender names, app names, timestamps, language/voice preferences, and any merchant UPI ID/shop name you enter for QR code display are stored <strong>100% locally on your device</strong>.</li>
+    </ul>
+
+    <h2>2. No External Servers, Cloud Backups, or Data Sharing</h2>
+    <ul>
+      <li><strong>No External Servers:</strong> UPI Soundbox has no backend servers and does not transmit notification contents, UPI IDs, or transaction history over the internet.</li>
+      <li><strong>No Third-Party Tracking or Ads:</strong> We do not use advertising SDKs, third-party analytics, or behavioral tracking.</li>
+      <li><strong>Cloud Backup Disabled:</strong> Android automatic cloud backup (<code>android:allowBackup="false"</code>) is disabled so your local payment history is not backed up to external cloud storage.</li>
+      <li><strong>User-Initiated Sharing Only:</strong> If you tap <em>Share Report</em> or <em>Share UPI Soundbox</em>, Android shares the summary text you choose to send using the app you select (such as WhatsApp). Nothing is shared automatically.</li>
+    </ul>
+
+    <h2>3. Permissions Used</h2>
+    <ul>
+      <li><strong>Notification Access (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>):</strong> Required to read incoming UPI payment notifications on-device for voice announcements.</li>
+      <li><strong>Foreground Service &amp; Notifications (<code>FOREGROUND_SERVICE</code>, <code>POST_NOTIFICATIONS</code>):</strong> Keeps the voice announcer active reliably in the background.</li>
+      <li><strong>Boot Completed &amp; Wake Lock (<code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code>):</strong> Reconnects the listener after device restart and keeps the CPU awake briefly while speaking an announcement.</li>
+      <li><strong>Ignore Battery Optimizations:</strong> Optional system setting requested so Android does not stop payment voice alerts when the screen is off.</li>
+    </ul>
+
+    <h2>4. Data Retention &amp; How to Delete Your Data</h2>
+    <p>You are always in full control of your data:</p>
+    <ul>
+      <li><strong>In-App Deletion:</strong> Tap the <strong>"Clear"</strong> button next to <em>Recent Payments</em> on the Dashboard at any time to permanently erase your local transaction history and widget totals.</li>
+      <li><strong>Complete Removal:</strong> Uninstalling the UPI Soundbox app immediately and permanently deletes all locally stored database records, preferences, and merchant QR details from your device.</li>
+      <li><strong>Revoking Access:</strong> You can disable Notification Access at any time in your Android device Settings.</li>
+    </ul>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      UPI Soundbox is intended for merchants and business owners and is not directed to children under 13. We do not knowingly collect personal information from anyone.
+    </p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>
+      If we update this Privacy Policy in the future, the updated version will be posted on this page with a revised effective date.
+    </p>
+
+    <h2>7. Contact Us</h2>
+    <p>
+      If you have any questions or concerns about this Privacy Policy or UPI Soundbox, please contact <strong>9e Solutions</strong> at:<br />
+      <a href="mailto:upisoundboxsupport@gmail.com">upisoundboxsupport@gmail.com</a>
+    </p>
+
+    <footer>
+      &copy; 2026 9e Solutions. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
